@@ -27,185 +27,338 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --color-chart-1: var(--chart-1);
-  --color-chart-2: var(--chart-2);
-  --color-chart-3: var(--chart-3);
-  --color-chart-4: var(--chart-4);
-  --color-chart-5: var(--chart-5);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
 }
 
 :root {
-  /* Tom Floral - Bright Lime Green & Terracotta Palette */
-  --primary: #8abb54;
-  --primary-foreground: #FFFFFF;
-  --sidebar-primary: #8abb54;
-  --sidebar-primary-foreground: #FFFFFF;
-  --chart-1: #A8C968;
-  --chart-2: #8abb54;
-  --chart-3: #6BA340;
-  --chart-4: #5A942F;
-  --chart-5: #4A8520;
-  --radius: 0.65rem;
-  --background: #F8F6F1;
-  --foreground: #2C2C2C;
-  --card: #FFFFFF;
-  --card-foreground: #2C2C2C;
-  --popover: #FFFFFF;
-  --popover-foreground: #2C2C2C;
-  --secondary: #C17A4A;
-  --secondary-foreground: #FFFFFF;
-  --muted: #E8E5DC;
-  --muted-foreground: #8B8B7E;
-  --accent: #C17A4A;
-  --accent-foreground: #FFFFFF;
-  --destructive: #D97706;
-  --destructive-foreground: #FFFFFF;
-  --border: #E8E5DC;
-  --input: #FFFFFF;
-  --ring: #8abb54;
-  --sidebar: #F8F6F1;
-  --sidebar-foreground: #2C2C2C;
-  --sidebar-accent: #8abb54;
-  --sidebar-accent-foreground: #FFFFFF;
-  --sidebar-border: #E8E5DC;
-  --sidebar-ring: #8abb54;
-}
-
-.dark {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-500);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.85 0.005 65);
-  --card: oklch(0.21 0.006 285.885);
-  --card-foreground: oklch(0.85 0.005 65);
-  --popover: oklch(0.21 0.006 285.885);
-  --popover-foreground: oklch(0.85 0.005 65);
-  --secondary: oklch(0.24 0.006 286.033);
-  --secondary-foreground: oklch(0.7 0.005 65);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground:  oklch(0.92 0.005 65);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.488 0.243 264.376);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --sidebar: oklch(0.21 0.006 285.885);
-  --sidebar-foreground: oklch(0.85 0.005 65);
-  --sidebar-accent: oklch(0.274 0.006 286.033);
-  --sidebar-accent-foreground:  oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.488 0.243 264.376);
+  --brand-green: #8bbb55;
+  --ink: #171a16;
+  --muted-ink: #454941;
+  --paper: #ffffff;
+  --soft-green: #f4f7ef;
+  --line: #dce5d3;
+  --primary: var(--brand-green);
+  --primary-foreground: #ffffff;
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--paper);
+  --card-foreground: var(--ink);
+  --popover: var(--paper);
+  --popover-foreground: var(--ink);
+  --secondary: var(--soft-green);
+  --secondary-foreground: var(--ink);
+  --muted: var(--soft-green);
+  --muted-foreground: var(--muted-ink);
+  --accent: var(--soft-green);
+  --accent-foreground: var(--ink);
+  --destructive: #b42318;
+  --destructive-foreground: #ffffff;
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--brand-green);
+  --radius: 0;
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
 }
 
 @layer base {
+  * {
+    @apply border-border outline-ring/50;
+    box-sizing: border-box;
+  }
+
   html {
     scroll-behavior: smooth;
   }
-  
-  * {
-    @apply border-border outline-ring/50;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  }
-  
+
   body {
     @apply bg-background text-foreground;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    font-weight: 400;
-    letter-spacing: 0;
+    margin: 0;
+    min-width: 320px;
+    font-family: Aptos, "Segoe UI", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
   }
-  
-  h1, h2, h3, h4, h5, h6 {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    font-weight: 700;
-    letter-spacing: -0.01em;
+
+  a {
+    color: inherit;
   }
-  
-  h1 {
-    @apply text-5xl md:text-6xl;
-  }
-  
-  h2 {
-    @apply text-4xl md:text-5xl;
-  }
-  
-  h3 {
-    @apply text-2xl md:text-3xl;
-  }
-  
-  p, span, a, li {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    font-weight: 400;
-  }
-  
-  button:not(:disabled),
-  [role="button"]:not([aria-disabled="true"]),
-  [type="button"]:not(:disabled),
-  [type="submit"]:not(:disabled),
-  [type="reset"]:not(:disabled),
-  a[href],
-  select:not(:disabled),
-  input[type="checkbox"]:not(:disabled),
-  input[type="radio"]:not(:disabled) {
-    @apply cursor-pointer;
+
+  img {
+    max-width: 100%;
   }
 }
 
-@layer components {
-  /**
-   * Custom container utility that centers content and adds responsive padding.
-   *
-   * This overrides Tailwind's default container behavior to:
-   * - Auto-center content (mx-auto)
-   * - Add responsive horizontal padding
-   * - Set max-width for large screens
-   *
-   * Usage: <div className="container">...</div>
-   *
-   * For custom widths, use max-w-* utilities directly:
-   * <div className="max-w-6xl mx-auto px-4">...</div>
-   */
-  .container {
+.site-shell {
+  min-height: 100vh;
+  overflow-x: clip;
+  background: var(--paper);
+}
+
+.brand-header {
+  display: grid;
+  min-height: clamp(6.25rem, 9vw, 8.75rem);
+  place-items: center;
+  padding: 1.15rem 1.5rem;
+  background: var(--brand-green);
+}
+
+.brand-logo {
+  display: block;
+  width: clamp(15.5rem, 25vw, 23.5rem);
+  height: auto;
+  object-fit: contain;
+}
+
+.title-section {
+  display: grid;
+  place-items: center;
+  padding: clamp(2rem, 4.5vw, 4rem) 1.5rem clamp(1.75rem, 3.8vw, 3.2rem);
+  background: var(--paper);
+}
+
+.page-title {
+  max-width: 70rem;
+  margin: 0;
+  color: #0b0c0a;
+  font-family: "Aptos Display", Aptos, "Segoe UI", Arial, sans-serif;
+  font-size: clamp(2rem, 3.45vw, 3.55rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.hero-picture {
+  display: block;
+  width: 85%;
+  margin: 0 auto;
+  line-height: 0;
+  background: transparent;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.notice-section {
+  position: relative;
+  padding: clamp(3.25rem, 6vw, 6.25rem) 1.5rem clamp(4.5rem, 8vw, 8rem);
+  background:
+    linear-gradient(90deg, transparent 0, transparent calc(50% - 35rem), rgba(139, 187, 85, 0.07) calc(50% - 35rem), rgba(139, 187, 85, 0.07) calc(50% - 34.86rem), transparent calc(50% - 34.86rem)),
+    var(--paper);
+}
+
+.notice-content {
+  width: min(100%, 70rem);
+  margin: 0 auto;
+  color: var(--ink);
+  font-size: clamp(1.05rem, 0.35vw + 0.96rem, 1.2rem);
+  font-weight: 400;
+  line-height: 1.57;
+}
+
+.notice-content p {
+  margin: 0 0 1.15em;
+}
+
+.notice-content .lead {
+  max-width: 66rem;
+  margin-bottom: 1.35em;
+  color: #10120f;
+  font-size: clamp(1.22rem, 0.75vw + 1.05rem, 1.65rem);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.012em;
+}
+
+.inquiries {
+  margin: clamp(2.35rem, 4vw, 3.5rem) 0 clamp(2.5rem, 4vw, 3.75rem);
+  padding: clamp(1.65rem, 3vw, 2.4rem);
+  border-left: 0.32rem solid var(--brand-green);
+  background: var(--soft-green);
+}
+
+.inquiries h2 {
+  margin: 0 0 0.55rem;
+  color: #10120f;
+  font-family: "Aptos Display", Aptos, "Segoe UI", Arial, sans-serif;
+  font-size: clamp(1.3rem, 0.75vw + 1.12rem, 1.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+.inquiries p {
+  margin-bottom: 1rem;
+}
+
+.contact-details {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem 1.1rem;
+  margin: 0;
+  font-style: normal;
+}
+
+.contact-details > span {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.contact-label {
+  color: var(--muted-ink);
+  font-size: 0.77em;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.contact-details a {
+  color: #315414;
+  font-weight: 700;
+  text-decoration-line: underline;
+  text-decoration-color: rgba(49, 84, 20, 0.38);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.16em;
+  transition: color 160ms cubic-bezier(0.23, 1, 0.32, 1),
+    text-decoration-color 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.contact-details a:hover {
+  color: #1e370b;
+  text-decoration-color: currentColor;
+}
+
+.contact-details a:focus-visible {
+  border-radius: 0.15rem;
+  outline: 0.18rem solid rgba(139, 187, 85, 0.55);
+  outline-offset: 0.2rem;
+}
+
+.contact-separator {
+  width: 1px;
+  height: 1.4rem;
+  background: #b9c9aa;
+}
+
+.notice-content .thanks {
+  max-width: 64rem;
+  margin-bottom: 2.15rem;
+}
+
+.signature {
+  padding-top: 0.15rem;
+}
+
+.signature p {
+  margin-bottom: 0.4rem;
+}
+
+.signature strong,
+.signature span {
+  display: block;
+}
+
+.signature span {
+  margin-top: 0.12rem;
+  color: var(--muted-ink);
+  font-size: 0.94em;
+}
+
+@media (max-width: 767px) {
+  .brand-header {
+    min-height: 6rem;
+    padding: 1rem 1.25rem;
+  }
+
+  .brand-logo {
+    width: min(16rem, 76vw);
+  }
+
+  .title-section {
+    padding: 1.65rem 1.25rem 1.55rem;
+  }
+
+  .page-title {
+    max-width: 21ch;
+    font-size: clamp(1.78rem, 8.2vw, 2.45rem);
+    line-height: 1.08;
+  }
+
+  .hero-image {
     width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    padding-left: 1rem; /* 16px - mobile padding */
-    padding-right: 1rem;
+    height: auto;
   }
 
-  .flex {
-    min-height: 0;
-    min-width: 0;
+  .hero-picture {
+    width: 100%;
+    margin: 0;
   }
 
-  @media (min-width: 640px) {
-    .container {
-      padding-left: 1.5rem; /* 24px - tablet padding */
-      padding-right: 1.5rem;
-    }
+  .notice-section {
+    padding: 2.5rem 1.25rem 4.5rem;
+    background: var(--paper);
   }
 
-  @media (min-width: 1024px) {
-    .container {
-      padding-left: 2rem; /* 32px - desktop padding */
-      padding-right: 2rem;
-      max-width: 1280px; /* Standard content width */
-    }
+  .notice-content {
+    font-size: 1.04rem;
+    line-height: 1.58;
+  }
+
+  .notice-content .lead {
+    font-size: 1.2rem;
+    line-height: 1.42;
+  }
+
+  .inquiries {
+    margin: 2.15rem -0.15rem 2.45rem;
+    padding: 1.45rem 1.2rem;
+    border-left-width: 0.28rem;
+  }
+
+  .contact-details {
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .contact-details > span {
+    width: 100%;
+  }
+
+  .contact-separator {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .brand-logo,
+  .page-title,
+  .notice-content {
+    animation: reveal 560ms cubic-bezier(0.23, 1, 0.32, 1) both;
+  }
+
+  .page-title {
+    animation-delay: 80ms;
+  }
+
+  .notice-content {
+    animation-delay: 140ms;
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
