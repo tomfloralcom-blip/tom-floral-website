@@ -36,34 +36,28 @@ export default function Home() {
         <section className="notice-section" aria-label="Business closure details">
           <article className="notice-content">
             <p className="lead">
-              Tom Floral, Inc. will officially conclude its business operations on
-              September 30, 2026.
+              Tom Floral, Inc. officially concluded its business operations on
+              September 30, 2026, as we transition into retirement.
             </p>
 
             <p>
-              Following shifts in the economic landscape and import tariffs, we have
-              wound down our operations to transition into retirement.
+              Since 1986, it has been an absolute privilege to serve as a wholesale
+              importer of handmade natural crafts. We are sincerely grateful to our
+              many customers, vendors, and business partners for your 40 years of
+              trust and support.
             </p>
 
             <p>
-              Since 1986, it has been a privilege to serve as a wholesale importer of
-              handmade natural crafts. We are sincerely grateful to the many customers,
-              vendors, and business partners who have supported us throughout this
-              40-year journey.
-            </p>
-
-            <p>
-              We are utilizing the remaining months of the year to finalize our
-              administrative paperwork ahead of our official corporate dissolution in
-              December 2026.
+              We are currently completing our final corporate paperwork ahead of our
+              official corporate dissolution in December 2026.
             </p>
 
             <section className="inquiries" aria-labelledby="inquiries-title">
-              <h2 id="inquiries-title">Final Inquiries</h2>
+              <h2 id="inquiries-title">Final Administration</h2>
               <p>
-                If you have any final questions or administrative requests, please
-                submit them by <strong>September 30, 2026.</strong> You may contact
-                Tommy Tam directly at:
+                Our deadline for general business inquiry has passed. For outstanding
+                corporate matters or critical administrative requests, Tommy Tam is
+                reachable directly through Feb 28, 2027:
               </p>
               <address className="contact-details">
                 <span>
