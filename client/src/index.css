@@ -96,9 +96,9 @@
 
 .brand-header {
   display: grid;
-  min-height: clamp(6.25rem, 9vw, 8.75rem);
+  min-height: clamp(5.5rem, 7vw, 7.2rem);
   place-items: center;
-  padding: 1.15rem 1.5rem;
+  padding: 0.8rem 1.5rem;
   background: var(--brand-green);
 }
 
@@ -112,7 +112,7 @@
 .title-section {
   display: grid;
   place-items: center;
-  padding: clamp(2rem, 4.5vw, 4rem) 1.5rem clamp(1.75rem, 3.8vw, 3.2rem);
+  padding: clamp(1.35rem, 2.8vw, 2.2rem) 1.5rem clamp(1.25rem, 2.3vw, 1.9rem);
   background: var(--paper);
 }
 
@@ -145,7 +145,7 @@
 
 .notice-section {
   position: relative;
-  padding: clamp(3.25rem, 6vw, 6.25rem) 1.5rem clamp(4.5rem, 8vw, 8rem);
+  padding: clamp(1.65rem, 3vw, 2.65rem) 1.5rem clamp(2rem, 3.5vw, 3rem);
   background:
     linear-gradient(90deg, transparent 0, transparent calc(50% - 35rem), rgba(139, 187, 85, 0.07) calc(50% - 35rem), rgba(139, 187, 85, 0.07) calc(50% - 34.86rem), transparent calc(50% - 34.86rem)),
     var(--paper);
@@ -157,16 +157,16 @@
   color: var(--ink);
   font-size: clamp(1.05rem, 0.35vw + 0.96rem, 1.2rem);
   font-weight: 400;
-  line-height: 1.57;
+  line-height: 1.5;
 }
 
 .notice-content p {
-  margin: 0 0 1.15em;
+  margin: 0 0 0.72em;
 }
 
 .notice-content .lead {
   max-width: 66rem;
-  margin-bottom: 1.35em;
+  margin-bottom: 0.82em;
   color: #10120f;
   font-size: clamp(1.22rem, 0.75vw + 1.05rem, 1.65rem);
   font-weight: 700;
@@ -175,14 +175,14 @@
 }
 
 .inquiries {
-  margin: clamp(2.35rem, 4vw, 3.5rem) 0 clamp(2.5rem, 4vw, 3.75rem);
-  padding: clamp(1.65rem, 3vw, 2.4rem);
+  margin: clamp(1.3rem, 2vw, 1.75rem) 0 clamp(1.4rem, 2.1vw, 1.85rem);
+  padding: clamp(1.2rem, 2vw, 1.6rem);
   border-left: 0.32rem solid var(--brand-green);
   background: var(--soft-green);
 }
 
 .inquiries h2 {
-  margin: 0 0 0.55rem;
+  margin: 0 0 0.35rem;
   color: #10120f;
   font-family: "Aptos Display", Aptos, "Segoe UI", Arial, sans-serif;
   font-size: clamp(1.3rem, 0.75vw + 1.12rem, 1.75rem);
@@ -192,7 +192,7 @@
 }
 
 .inquiries p {
-  margin-bottom: 1rem;
+  margin-bottom: 0.65rem;
 }
 
 .contact-details {
@@ -249,15 +249,15 @@
 
 .notice-content .thanks {
   max-width: 64rem;
-  margin-bottom: 2.15rem;
+  margin-bottom: 0.85rem;
 }
 
 .signature {
-  padding-top: 0.15rem;
+  padding-top: 0;
 }
 
 .signature p {
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.22rem;
 }
 
 .signature strong,
@@ -273,8 +273,8 @@
 
 @media (max-width: 767px) {
   .brand-header {
-    min-height: 6rem;
-    padding: 1rem 1.25rem;
+    min-height: 5.6rem;
+    padding: 0.8rem 1.25rem;
   }
 
   .brand-logo {
@@ -282,7 +282,7 @@
   }
 
   .title-section {
-    padding: 1.65rem 1.25rem 1.55rem;
+    padding: 1.25rem 1.25rem 1.15rem;
   }
 
   .page-title {
@@ -302,23 +302,23 @@
   }
 
   .notice-section {
-    padding: 2.5rem 1.25rem 4.5rem;
+    padding: 1.6rem 1.25rem 2.4rem;
     background: var(--paper);
   }
 
   .notice-content {
     font-size: 1.04rem;
-    line-height: 1.58;
+    line-height: 1.52;
   }
 
   .notice-content .lead {
     font-size: 1.2rem;
-    line-height: 1.42;
+    line-height: 1.38;
   }
 
   .inquiries {
-    margin: 2.15rem -0.15rem 2.45rem;
-    padding: 1.45rem 1.2rem;
+    margin: 1.45rem -0.15rem 1.55rem;
+    padding: 1.2rem 1.1rem;
     border-left-width: 0.28rem;
   }
 
