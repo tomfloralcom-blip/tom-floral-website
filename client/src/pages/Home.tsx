@@ -36,45 +36,33 @@ export default function Home() {
         <section className="notice-section" aria-label="Business closure details">
           <article className="notice-content">
             <p className="lead">
-              Tom Floral, Inc. officially concluded its business operations on
-              September 30, 2026, as we transition into retirement.
+              Tom Floral, Inc. will permanently close on December 15, 2026.
             </p>
 
             <p>
-              Since 1986, it has been an absolute privilege to serve as a wholesale
-              importer of handmade natural crafts. We are sincerely grateful to our
-              many customers, vendors, and business partners for your 40 years of
-              trust and support.
+              We extend our sincere gratitude to our customers, vendors, and business
+              partners for 40 wonderful years of trust and partnership.
             </p>
 
-            <p>
-              We are currently completing our final corporate paperwork ahead of our
-              official corporate dissolution in December 2026.
-            </p>
-
-            <section className="inquiries" aria-labelledby="inquiries-title">
-              <h2 id="inquiries-title">Final Administration</h2>
+            <section className="final-matters" aria-label="Final corporate matters">
               <p>
-                Our deadline for general business inquiry has passed. For outstanding
-                corporate matters or critical administrative requests, Tommy Tam is
-                reachable directly through Feb 28, 2027:
+                For final corporate matters, Tommy Tam remains reachable through Feb
+                28, 2027:
               </p>
               <address className="contact-details">
                 <span>
-                  <span className="contact-label">Email</span>
+                  <span className="contact-label">Email:</span>
                   <a href="mailto:support@tomfloral.com">support@tomfloral.com</a>
                 </span>
-                <span className="contact-separator" aria-hidden="true" />
                 <span>
-                  <span className="contact-label">Phone</span>
+                  <span className="contact-label">Phone:</span>
                   <a href="tel:+19253606388">925-360-6388</a>
                 </span>
               </address>
             </section>
 
             <p className="thanks">
-              Thank you for your decades of partnership. We wish you and your business
-              continued success.
+              Thank you for your valued support over the past four decades.
             </p>
 
             <div className="signature">
