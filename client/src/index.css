@@ -195,6 +195,26 @@
   margin-bottom: 0.65rem;
 }
 
+.final-matters {
+  margin: 1.15em 0 1.45em;
+}
+
+.final-matters p {
+  margin-bottom: 0.55em;
+}
+
+.final-matters .contact-label {
+  color: var(--ink);
+  font-size: 1em;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.final-matters .contact-details a {
+  font-weight: 400;
+}
+
 .contact-details {
   display: flex;
   flex-wrap: wrap;
