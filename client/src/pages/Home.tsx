@@ -36,7 +36,7 @@ export default function Home() {
         <section className="notice-section" aria-label="Business closure details">
           <article className="notice-content">
             <p className="lead">
-              Tom Floral, Inc. will permanently close on December 15, 2026.
+              Tom Floral, Inc. permanently closed on December 15, 2026.
             </p>
 
             <p>
